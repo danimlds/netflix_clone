@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clone Netflix</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Netflix</div>
+
+      <!-- Botão hambúrguer (só aparece no mobile) -->
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Menu de navegação -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Séries</a></li>
+        <li><a href="#">Filmes</a></li>
+        <li><a href="#">Bombando</a></li>
+        <li><a href="#">Minha Lista</a></li>
+        <li class="login-btn">
+          <button id="login">Entrar</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main>
+    <section class="em-alta">
+      <h2>Em alta</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="img/onepiece.jpg" alt="One Piece">
+          <span class="rank">1</span>
+        </article>
+        <article class="card">
+          <img src="img/wandinha.jpg" alt="Wandinha">
+          <span class="rank">2</span>
+        </article>
+        <article class="card">
+          <img src="img/desobedientes.jpg" alt="Desobedientes">
+          <span class="rank">3</span>
+        </article>
+        <article class="card">
+          <img src="img/guinness.jpg" alt="House of Guinness">
+          <span class="rank">4</span>
+        </article>
+        <article class="card">
+          <img src="img/casamento.jpg" alt="Casamento às Cegas Brasil">
+          <span class="rank">5</span>
+        </article>
+        <article class="card">
+          <img src="img/outro.jpg" alt="Outro destaque">
+          <span class="rank">6</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="motivos">
+      <h2>Mais motivos para assinar</h2>
+      <div class="motivos-grid">
+        <article class="motivo">
+          <h3>Aproveite na TV</h3>
+          <p>Assista em Smart TVs, PlayStation, Xbox, Chromecast, Apple TV, aparelhos de Blu-ray e outros dispositivos.</p>
+        </article>
+        <article class="motivo">
+          <h3>Baixe séries para assistir offline</h3>
+          <p>Salve seus títulos favoritos e sempre tenha algo para assistir.</p>
+        </article>
+        <article class="motivo">
+          <h3>Assista onde quiser</h3>
+          <p>Assista a quantos filmes e séries quiser no celular, tablet, laptop e TV.</p>
+        </article>
+        <article class="motivo">
+          <h3>Crie perfis para crianças</h3>
+          <p>Deixe as crianças se aventurarem com seus personagens favoritos em um espaço feito só para elas, sem pagar a mais por isso.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Clone Netflix - Projeto de Estudo</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
